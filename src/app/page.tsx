@@ -307,9 +307,9 @@ function WeddingContent() {
               />
 
               <div className={`relative z-20 text-center px-12 transition-all duration-1000 ease-out delay-700 ${ready ? "opacity-100 translate-y-0" : "opacity-0 translate-y-5"}`}>
-                <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#7A111E]">Save Our Date</p>
+                <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#FFF6E0]">Save Our Date</p>
                 <h2 className="font-script text-5xl sm:text-6xl text-[#B08840] my-2 leading-tight drop-shadow-[0_2px_8px_rgba(176,136,64,0.2)]">Surya &amp; Intan</h2>
-                <p className="font-serif italic text-xs sm:text-sm text-[#4A4338] max-w-[230px] mx-auto leading-relaxed">&ldquo;Two souls with but a single thought, two hearts that beat as one.&rdquo;</p>
+                <p className="font-serif italic text-xs sm:text-sm text-[#FFF6E0] max-w-[230px] mx-auto leading-relaxed">&ldquo;Two souls with but a single thought, two hearts that beat as one.&rdquo;</p>
                 <div className="mt-4 inline-block rounded-full border border-[#B8924A]/60 bg-[#FAF6EE]/95 px-5 py-1.5 shadow-sm">
                   <span className="text-xs font-semibold tracking-[0.25em] text-[#2B2620]">09 . 01 . 2027</span>
                 </div>
