@@ -367,7 +367,7 @@ function WeddingContent() {
                       <div className="relative w-full h-full rounded-t-full rounded-b-xl overflow-hidden bg-gradient-to-b from-[#7A111E] to-[#3B060C]">
                         <span className="pointer-events-none absolute inset-0 flex items-center justify-center font-script text-5xl text-[#F3D899]/85 select-none">S</span>
                         <img
-                          src="/images/groom-photo.jpeg"
+                          src="/images/Surya.jpeg"
                           alt="Foto Surya Hermawan"
                           className="relative z-10 block w-full h-full object-cover object-[center_80%] scale-125 transition-transform duration-700 hover:scale-[1.3]"
                           onError={(e) => {
@@ -394,7 +394,7 @@ function WeddingContent() {
                       <div className="relative w-full h-full rounded-t-full rounded-b-xl overflow-hidden bg-gradient-to-b from-[#7A111E] to-[#3B060C]">
                         <span className="pointer-events-none absolute inset-0 flex items-center justify-center font-script text-5xl text-[#F3D899]/85 select-none">I</span>
                         <img
-                          src="/images/bride-photo.jpeg"
+                          src="/images/Intan.jpeg"
                           alt="Foto Intan"
                           className="relative z-10 block w-full h-full object-cover object-[center_80%] scale-125 transition-transform duration-700 hover:scale-[1.3]"
                           onError={(e) => {
