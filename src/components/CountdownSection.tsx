@@ -12,7 +12,7 @@ interface TimeRemaining {
   seconds: number;
 }
 
-const EVENT_TARGET_MS = new Date("2027-01-09T08:00:00+07:00").getTime();
+const EVENT_TARGET_MS = new Date("2027-01-09T09:00:00+07:00").getTime();
 
 const ZERO_TIME: TimeRemaining = {
   days: 0,

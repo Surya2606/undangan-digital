@@ -412,7 +412,7 @@ function WeddingContent() {
                 <TiltCard3D className="relative rounded-3xl bg-[#FAF6EE] p-8 shadow-2xl border border-[#D6B779]/70">
                   <img src="/images/botanical-sprig.png" alt="" className="pointer-events-none absolute top-3 left-3 w-16 opacity-80 -scale-x-100" />
                   <h3 className="font-serif text-2xl font-bold text-[#2B2620]">Resepsi Pernikahan</h3>
-                  <p className="text-sm font-semibold text-[#7A111E] mt-2">11.00 – 14.00 WIB</p>
+                  <p className="text-sm font-semibold text-[#7A111E] mt-2">11.00 – Selesai</p>
                   <p className="text-sm text-[#4A4338] mt-3 leading-relaxed">
                     Kediaman Mempelai Wanita
                     <br />
@@ -422,7 +422,7 @@ function WeddingContent() {
               </div>
 
               <a
-                href="https://maps.google.com"
+                href="https://maps.app.goo.gl/EnqN59UgvUutGwDf9?g_st=iw"
                 target="_blank"
                 rel="noreferrer"
                 className="mt-8 inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#C8A45D] to-[#E5C98B] px-7 py-3 text-xs font-semibold uppercase tracking-[0.2em] text-[#240307] shadow-lg transition-transform hover:scale-105"
@@ -531,15 +531,16 @@ function WeddingContent() {
         <a href="#hero" className="p-2 text-[#E8C988] hover:scale-110 transition-transform" title="Save Our Date">
           <Home className="w-4 h-4" />
         </a>
+        <a href="#countdown" className="p-2 text-[#E8C988] hover:scale-110 transition-transform" title="Countdown">
+          <Clock className="w-4 h-4" />
+        </a>
         <a href="#couple" className="p-2 text-[#E8C988] hover:scale-110 transition-transform" title="Mempelai">
           <Users className="w-4 h-4" />
         </a>
         <a href="#event" className="p-2 text-[#E8C988] hover:scale-110 transition-transform" title="Acara">
           <CalendarHeart className="w-4 h-4" />
         </a>
-        <a href="#countdown" className="p-2 text-[#E8C988] hover:scale-110 transition-transform" title="Countdown">
-          <Clock className="w-4 h-4" />
-        </a>
+
         <a href="#gift" className="p-2 text-[#E8C988] hover:scale-110 transition-transform" title="Amplop & Transfer">
           <Gift className="w-4 h-4" />
         </a>
