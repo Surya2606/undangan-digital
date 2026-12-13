@@ -528,7 +528,6 @@ function WeddingContent() {
                     />
                     <select value={rsvpStatus} onChange={(e) => setRsvpStatus(e.target.value)} className="rounded-xl border border-[#D6B779]/60 bg-white px-4 py-2.5 text-sm focus:border-[#B08840] focus:outline-none">
                       <option value="Hadir">Akan Hadir</option>
-                      <option value="Masih Ragu">Masih Ragu</option>
                       <option value="Tidak Hadir">Berhalangan</option>
                     </select>
                   </div>
