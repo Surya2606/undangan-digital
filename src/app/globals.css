@@ -1,0 +1,171 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ivory: #faf6ee;
+  --champagne: #d6b779;
+  --gold: #b8924a;
+  --sage: #4c6453;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #131715;
+  color: #2b2620;
+}
+
+body {
+  overflow-x: hidden;
+  font-feature-settings:
+    "kern" 1,
+    "liga" 1;
+}
+
+/* Efek Sketch-to-Real untuk Bingkai Oval 3D */
+@keyframes frameSketchToReal {
+  0% {
+    opacity: 0;
+    filter: grayscale(100%) contrast(185%) brightness(1.18) drop-shadow(0 0 0 transparent);
+    clip-path: circle(8% at 50% 50%);
+    transform: scale(0.92);
+  }
+  48% {
+    opacity: 1;
+    filter: grayscale(100%) contrast(165%) brightness(1.12);
+    clip-path: circle(85% at 50% 50%);
+    transform: scale(0.99);
+  }
+  100% {
+    opacity: 1;
+    filter: grayscale(0%) contrast(100%) brightness(1) drop-shadow(0 24px 42px rgba(24, 20, 14, 0.28));
+    clip-path: circle(120% at 50% 50%);
+    transform: scale(1);
+  }
+}
+
+.animate-frame-sketch-real {
+  animation: frameSketchToReal 1.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Lentera Taman Berayun Lembut */
+@keyframes lanternSway {
+  0%,
+  100% {
+    transform: rotate(-3.5deg);
+  }
+  50% {
+    transform: rotate(3.5deg);
+  }
+}
+
+.animate-lantern-sway {
+  transform-origin: top center;
+  animation: lanternSway 4.8s ease-in-out infinite;
+}
+
+.animate-lantern-sway-delayed {
+  transform-origin: top center;
+  animation: lanternSway 5.4s ease-in-out 1.2s infinite;
+}
+
+/* Kupu-kupu Mengepak Halus Saat Hinggap */
+@keyframes butterflyFlutter {
+  0%,
+  100% {
+    transform: scaleX(1) rotate(-8deg) translateY(0px);
+  }
+  50% {
+    transform: scaleX(0.74) rotate(-4deg) translateY(-4px);
+  }
+}
+
+.animate-butterfly-idle {
+  animation: butterflyFlutter 2.2s ease-in-out infinite;
+}
+
+/* Kelopak Melayang Lambat */
+@keyframes petalsDrift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(-12px, 14px, 0) rotate(2deg);
+  }
+}
+
+.animate-petals-drift {
+  animation: petalsDrift 9s ease-in-out infinite;
+}
+
+/* Kursor Kilau & Partikel Kunang-Kunang */
+@keyframes fireflyFloat {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(0.85);
+    opacity: 0.25;
+  }
+  50% {
+    transform: translate3d(14px, -24px, 0) scale(1.25);
+    opacity: 0.95;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #161a17;
+}
+::-webkit-scrollbar-thumb {
+  background: #b8924a;
+  border-radius: 9999px;
+}
+/* Animasi Melayang Halus untuk Pasangan Pengantin Kartun */
+@keyframes coupleGentleFloat {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-couple-float {
+  animation: coupleGentleFloat 4.2s ease-in-out infinite;
+}
+
+/* Animasi Payung Susun 3 Tingkat Bergoyang Lembut */
+@keyframes umbrellaSway {
+  0%,
+  100% {
+    transform: rotate(-1.5deg);
+  }
+  50% {
+    transform: rotate(1.5deg);
+  }
+}
+
+.animate-umbrella-sway {
+  transform-origin: bottom center;
+  animation: umbrellaSway 5s ease-in-out infinite;
+}
+
+/* Animasi Hordeng Atas Mengalun */
+@keyframes curtainBreeze {
+  0%,
+  100% {
+    transform: scaleY(1) translateY(0px);
+  }
+  50% {
+    transform: scaleY(1.02) translateY(3px);
+  }
+}
+
+.animate-curtain-breeze {
+  transform-origin: top center;
+  animation: curtainBreeze 6s ease-in-out infinite;
+}
