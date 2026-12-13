@@ -11,10 +11,19 @@ import TiltCard3D from "@/components/TiltCard3D";
 import AmbientMusic from "@/components/AmbientMusic";
 import CountdownSection from "@/components/CountdownSection";
 import GiftSection from "@/components/GiftSection";
+import { supabase } from "@/lib/supabase";
 
 const MAROON_BG_STYLE: React.CSSProperties = {
   background: "radial-gradient(circle at 50% 38%, #6B0E19 0%, #3F060D 58%, #1D0205 100%)",
 };
+
+interface WishItem {
+  id?: string;
+  name: string;
+  status: string;
+  message: string;
+  created_at?: string;
+}
 
 function WeddingContent() {
   const searchParams = useSearchParams();
@@ -25,18 +34,43 @@ function WeddingContent() {
   const [rsvpName, setRsvpName] = useState(guestName === "Tamu Undangan Kehormatan" ? "" : guestName);
   const [rsvpStatus, setRsvpStatus] = useState("Hadir");
   const [rsvpMessage, setRsvpMessage] = useState("");
-  const [wishes, setWishes] = useState([
-    {
-      name: "Dimas & Laras",
-      status: "Hadir",
-      text: "Selamat menempuh hidup baru Surya & Intan! Semoga menjadi keluarga yang sakinah, mawaddah, warahmah.",
-    },
-    {
-      name: "Keluarga Besar Hendrawan",
-      status: "Hadir",
-      text: "Turut berbahagia atas pernikahan kalian berdua. Sampai bertemu di acara resepsi!",
-    },
-  ]);
+  const [wishes, setWishes] = useState<WishItem[]>([]);
+  const [loadingWishes, setLoadingWishes] = useState(true);
+  const [submittingWish, setSubmittingWish] = useState(false);
+  const [wishError, setWishError] = useState<string | null>(null);
+
+  // Sinkronkan nama tamu dari query ?to= jika belum diisi manual
+  useEffect(() => {
+    if (guestName && guestName !== "Tamu Undangan Kehormatan") {
+      setRsvpName((prev) => prev || guestName);
+    }
+  }, [guestName]);
+
+  // Ambil daftar ucapan & RSVP dari database Supabase
+  useEffect(() => {
+    let active = true;
+
+    async function loadWishes() {
+      setLoadingWishes(true);
+      setWishError(null);
+
+      const { data, error } = await supabase.from("rsvp_wishes").select("id, name, status, message, created_at").order("created_at", { ascending: false });
+
+      if (!active) return;
+
+      if (error) {
+        setWishError("Gagal memuat daftar ucapan dari server.");
+      } else if (data) {
+        setWishes(data);
+      }
+      setLoadingWishes(false);
+    }
+
+    loadWishes();
+    return () => {
+      active = false;
+    };
+  }, []);
 
   // Paksa posisi awal selalu mulai dari paling atas (halaman pertama) saat dibuka / di-refresh
   useEffect(() => {
@@ -63,11 +97,32 @@ function WeddingContent() {
     };
   }, [gateOpened]);
 
-  const handleSendWish = (e: React.FormEvent) => {
+  const handleSendWish = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!rsvpName.trim() || !rsvpMessage.trim()) return;
-    setWishes([{ name: rsvpName.trim(), status: rsvpStatus, text: rsvpMessage.trim() }, ...wishes]);
-    setRsvpMessage("");
+    if (!rsvpName.trim() || !rsvpMessage.trim() || submittingWish) return;
+
+    setSubmittingWish(true);
+    setWishError(null);
+
+    const payload = {
+      name: rsvpName.trim(),
+      status: rsvpStatus,
+      message: rsvpMessage.trim(),
+    };
+
+    const { data, error } = await supabase.from("rsvp_wishes").insert([payload]).select("id, name, status, message, created_at").single();
+
+    setSubmittingWish(false);
+
+    if (error) {
+      setWishError("Ucapan gagal disimpan. Coba beberapa saat lagi.");
+      return;
+    }
+
+    if (data) {
+      setWishes((prev) => [data, ...prev]);
+      setRsvpMessage("");
+    }
   };
 
   return (
@@ -484,12 +539,14 @@ function WeddingContent() {
                     onChange={(e) => setRsvpMessage(e.target.value)}
                     className="w-full rounded-xl border border-[#D6B779]/60 bg-white px-4 py-2.5 text-sm focus:border-[#B08840] focus:outline-none"
                   />
+                  {wishError && <p className="text-xs font-medium text-[#7A111E]">{wishError}</p>}
                   <button
                     type="submit"
-                    className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#C8A45D] to-[#E5C98B] px-6 py-2.5 text-xs font-semibold uppercase tracking-[0.2em] text-[#240307] shadow-md hover:opacity-95"
+                    disabled={submittingWish}
+                    className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#C8A45D] to-[#E5C98B] px-6 py-2.5 text-xs font-semibold uppercase tracking-[0.2em] text-[#240307] shadow-md hover:opacity-95 disabled:opacity-60"
                   >
                     <Send className="w-3.5 h-3.5" />
-                    Kirim Ucapan
+                    {submittingWish ? "Mengirim..." : "Kirim Ucapan"}
                   </button>
                 </form>
 
@@ -507,15 +564,21 @@ function WeddingContent() {
                 </div>
 
                 <div className="mt-6 space-y-3 max-h-60 overflow-y-auto pr-1">
-                  {wishes.map((w, idx) => (
-                    <div key={idx} className="rounded-2xl bg-white p-4 border border-[#D6B779]/30">
-                      <div className="flex items-center justify-between">
-                        <span className="font-semibold text-sm text-[#2B2620]">{w.name}</span>
-                        <span className="rounded-full bg-[#7A111E]/10 px-2.5 py-0.5 text-[11px] font-medium text-[#7A111E]">{w.status}</span>
+                  {loadingWishes ? (
+                    <p className="text-xs text-[#4A4338] text-center py-4">Memuat ucapan tamu...</p>
+                  ) : wishes.length === 0 ? (
+                    <p className="text-xs text-[#4A4338] text-center py-4">Belum ada ucapan. Jadilah yang pertama mengirimkan doa!</p>
+                  ) : (
+                    wishes.map((w, idx) => (
+                      <div key={w.id ?? idx} className="rounded-2xl bg-white p-4 border border-[#D6B779]/30">
+                        <div className="flex items-center justify-between">
+                          <span className="font-semibold text-sm text-[#2B2620]">{w.name}</span>
+                          <span className="rounded-full bg-[#7A111E]/10 px-2.5 py-0.5 text-[11px] font-medium text-[#7A111E]">{w.status}</span>
+                        </div>
+                        <p className="text-xs sm:text-sm text-[#4A4338] mt-1.5 leading-relaxed">{w.message}</p>
                       </div>
-                      <p className="text-xs sm:text-sm text-[#4A4338] mt-1.5 leading-relaxed">{w.text}</p>
-                    </div>
-                  ))}
+                    ))
+                  )}
                 </div>
               </div>
             </div>
@@ -540,7 +603,6 @@ function WeddingContent() {
         <a href="#event" className="p-2 text-[#E8C988] hover:scale-110 transition-transform" title="Acara">
           <CalendarHeart className="w-4 h-4" />
         </a>
-
         <a href="#gift" className="p-2 text-[#E8C988] hover:scale-110 transition-transform" title="Amplop & Transfer">
           <Gift className="w-4 h-4" />
         </a>
