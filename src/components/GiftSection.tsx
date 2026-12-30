@@ -50,7 +50,7 @@ export default function GiftSection() {
       {(ready) => (
         <>
           {/* Layer 1: Tekstur Sutra / Kabut Lembut */}
-          <div className={`absolute inset-0 bg-cover bg-center transition-all duration-[1300ms] ${ready ? "opacity-15 scale-100" : "opacity-0 scale-105"}`} style={{ backgroundImage: "url('/images/hero-bg-mist.jpg')" }} />
+          <div className={`absolute inset-0 bg-cover bg-center transition-all duration-[1300ms] ${ready ? "opacity-15 scale-100" : "opacity-0 scale-105"}`} style={{ backgroundImage: "url('/images/hero-bg-mist.webp')" }} />
 
           {/* Layer 2: Gradasi Champagne Ivory & Vignette Emas Hangat (Berbeda jauh dari Maroon Countdown) */}
           <div

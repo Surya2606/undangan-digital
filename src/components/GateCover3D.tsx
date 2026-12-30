@@ -53,7 +53,7 @@ export default function GateCover3D({ guestName, onOpenComplete }: GateCover3DPr
       }}
     >
       {/* Layer 1: Latar Gerbang Batu Taman */}
-      <div className={`absolute inset-0 bg-cover bg-center transition-transform duration-[1600ms] ease-out ${opening ? "scale-125" : "scale-105"}`} style={{ backgroundImage: "url('/images/gate-arch-backdrop.jpg')" }} />
+      <div className={`absolute inset-0 bg-cover bg-center transition-transform duration-[1600ms] ease-out ${opening ? "scale-125" : "scale-105"}`} style={{ backgroundImage: "url('/images/gate-arch-backdrop.webp')" }} />
 
       <div className="absolute inset-0 bg-gradient-to-b from-[#0E1310]/70 via-[#0E1310]/50 to-[#0E1310]/85" />
 
