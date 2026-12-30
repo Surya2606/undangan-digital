@@ -31,8 +31,8 @@ export default function GoldenDustAnimation() {
   return (
     <div className="absolute inset-0 pointer-events-none overflow-hidden z-10">
       {/* Ornamen Sudut Ukiran Emas */}
-      <img src="/images/card-crown-top.png" alt="" className="absolute -top-6 -left-16 w-48 opacity-25 rotate-45 mix-blend-color-dodge" />
-      <img src="/images/card-crown-top.png" alt="" className="absolute -top-6 -right-16 w-48 opacity-25 -rotate-45 mix-blend-color-dodge" />
+      <img src="/images/card-crown-top.webp" alt="" className="absolute -top-6 -left-16 w-48 opacity-25 rotate-45 mix-blend-color-dodge" />
+      <img src="/images/card-crown-top.webp" alt="" className="absolute -top-6 -right-16 w-48 opacity-25 -rotate-45 mix-blend-color-dodge" />
 
       {/* Partikel Debu Emas Melayang */}
       {sparkles.map((s) => (

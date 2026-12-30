@@ -62,9 +62,9 @@ export default function GiftSection() {
 
           {/* Layer 3: Bingkai Garis Emas Klasik & Rangkaian Mawar Putih di Sudut */}
           <div className="pointer-events-none absolute inset-4 sm:inset-8 rounded-3xl border border-[#B08840]/35" />
-          <img src="/images/flower-cluster-white.png" alt="" aria-hidden="true" className={`pointer-events-none absolute -top-6 -left-6 w-44 sm:w-60 transition-opacity duration-1000 ${ready ? "opacity-75" : "opacity-0"}`} />
+          <img src="/images/flower-cluster-white.webp" alt="" aria-hidden="true" className={`pointer-events-none absolute -top-6 -left-6 w-44 sm:w-60 transition-opacity duration-1000 ${ready ? "opacity-75" : "opacity-0"}`} />
           <img
-            src="/images/flower-cluster-white.png"
+            src="/images/flower-cluster-white.webp"
             alt=""
             aria-hidden="true"
             className={`pointer-events-none absolute -bottom-6 -right-6 w-44 sm:w-60 -scale-x-100 -scale-y-100 transition-opacity duration-1000 ${ready ? "opacity-75" : "opacity-0"}`}
@@ -72,13 +72,13 @@ export default function GiftSection() {
 
           <div className="relative z-10 max-w-4xl w-full text-center">
             <div className={`transition-all duration-1000 delay-200 ${ready ? "opacity-100 scale-100" : "opacity-0 scale-75"}`}>
-              <img src="/images/wax-seal-3d.png" alt="Segel Amplop Emas" className="mx-auto w-20 h-20 object-contain mb-3 drop-shadow-md" />
+              <img src="/images/wax-seal-3d.webp" alt="Segel Amplop Emas" className="mx-auto w-20 h-20 object-contain mb-3 drop-shadow-md" />
               <p className="text-xs font-semibold uppercase tracking-[0.3em] text-[#9E7530]">Wedding Gift</p>
               <h2 className="font-serif text-3xl sm:text-5xl font-semibold text-[#6E0E1A] mt-2">Amplop &amp; Transfer</h2>
               <p className="font-serif text-sm sm:text-base text-[#4A4338] max-w-xl mx-auto mt-3 leading-relaxed">
                 Doa restu Anda merupakan karunia yang sangat berarti bagi kami. Jika berkenan memberikan tanda kasih, dapat disalurkan melalui informasi transfer di bawah ini:
               </p>
-              <img src="/images/floral-divider-3d.png" alt="" aria-hidden="true" className="mx-auto w-72 sm:w-96 object-contain my-4" />
+              <img src="/images/floral-divider-3d.webp" alt="" aria-hidden="true" className="mx-auto w-72 sm:w-96 object-contain my-4" />
             </div>
 
             <div className={`grid grid-cols-1 md:grid-cols-2 gap-6 mt-6 transition-all duration-1000 delay-[650ms] ${ready ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}>

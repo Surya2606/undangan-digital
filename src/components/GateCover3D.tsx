@@ -59,7 +59,7 @@ export default function GateCover3D({ guestName, onOpenComplete }: GateCover3DPr
 
       {/* Layer 2: Sulur Bunga Gantung Atas */}
       <img
-        src="/images/hanging-garland-top.png"
+        src="/images/hanging-garland-top.webp"
         alt="Sulur Bunga Gerbang"
         className={`pointer-events-none absolute top-0 left-1/2 -translate-x-1/2 w-[115%] max-w-4xl object-contain z-20 transition-all duration-1000 ${opening ? "-translate-y-24 opacity-0" : "translate-y-0 opacity-100"}`}
       />
@@ -75,7 +75,7 @@ export default function GateCover3D({ guestName, onOpenComplete }: GateCover3DPr
               transform: opening ? "rotateY(-102deg)" : "rotateY(0deg)",
             }}
           >
-            <img src="/images/gate-door-left.png" alt="Gerbang Kiri" className="h-full w-auto max-w-full object-contain object-right drop-shadow-[0_20px_35px_rgba(0,0,0,0.65)]" />
+            <img src="/images/gate-door-left.webp" alt="Gerbang Kiri" className="h-full w-auto max-w-full object-contain object-right drop-shadow-[0_20px_35px_rgba(0,0,0,0.65)]" />
           </div>
 
           {/* Daun Pintu Kanan */}
@@ -86,7 +86,7 @@ export default function GateCover3D({ guestName, onOpenComplete }: GateCover3DPr
               transform: opening ? "rotateY(102deg)" : "rotateY(0deg)",
             }}
           >
-            <img src="/images/gate-door-right.png" alt="Gerbang Kanan" className="h-full w-auto max-w-full object-contain object-left drop-shadow-[0_20px_35px_rgba(0,0,0,0.65)]" />
+            <img src="/images/gate-door-right.webp" alt="Gerbang Kanan" className="h-full w-auto max-w-full object-contain object-left drop-shadow-[0_20px_35px_rgba(0,0,0,0.65)]" />
           </div>
         </div>
       </div>
@@ -106,7 +106,7 @@ export default function GateCover3D({ guestName, onOpenComplete }: GateCover3DPr
 
           <button onClick={handleOpen} className="group relative inline-flex flex-col items-center gap-2 mt-2 focus:outline-none">
             <div className="relative w-20 h-20 transition-transform duration-300 group-hover:scale-110">
-              <img src="/images/wax-seal-3d.png" alt="Segel Lilin Emas" className="w-full h-full object-contain drop-shadow-[0_10px_20px_rgba(0,0,0,0.5)]" />
+              <img src="/images/wax-seal-3d.webp" alt="Segel Lilin Emas" className="w-full h-full object-contain drop-shadow-[0_10px_20px_rgba(0,0,0,0.5)]" />
             </div>
 
             <span className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#C8A45D] to-[#E5C98B] px-6 py-2.5 text-xs font-semibold uppercase tracking-[0.2em] text-[#1A1610] shadow-lg transition-all group-hover:shadow-[#D6B779]/40">

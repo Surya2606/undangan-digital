@@ -19,25 +19,25 @@ export default function MaroonWallpaperDecor({ ready, variant = "default" }: Mar
       />
 
       {/* Kelopak bunga melayang lembut */}
-      <img src="/images/rose-petals-float.png" alt="" className={`absolute inset-0 h-full w-full object-cover animate-petals-drift transition-opacity duration-1000 delay-300 ${ready ? "opacity-45" : "opacity-0"}`} />
+      <img src="/images/rose-petals-float.webp" alt="" className={`absolute inset-0 h-full w-full object-cover animate-petals-drift transition-opacity duration-1000 delay-300 ${ready ? "opacity-45" : "opacity-0"}`} />
 
       {/* Ornamen sudut kiri atas */}
       <img
-        src={variant === "pavilion" ? "/images/botanical-sprig.png" : "/images/corner-rose-mini.png"}
+        src={variant === "pavilion" ? "/images/botanical-sprig.webp" : "/images/corner-rose-mini.webp"}
         alt=""
         className={`absolute top-6 left-4 sm:left-8 w-20 sm:w-28 object-contain transition-all duration-1000 delay-500 ${ready ? "opacity-45 translate-x-0 translate-y-0" : "opacity-0 -translate-x-6 -translate-y-6"}`}
       />
 
       {/* Ornamen sudut kanan bawah */}
       <img
-        src={variant === "garden" ? "/images/corner-rose-mini.png" : "/images/botanical-sprig.png"}
+        src={variant === "garden" ? "/images/corner-rose-mini.webp" : "/images/botanical-sprig.webp"}
         alt=""
         className={`absolute bottom-16 right-4 sm:right-8 w-20 sm:w-28 -scale-x-100 object-contain transition-all duration-1000 delay-700 ${ready ? "opacity-45 translate-x-0 translate-y-0" : "opacity-0 translate-x-6 translate-y-6"}`}
       />
 
       {/* Kupu-kupu emas kecil di area tepi atas kanan */}
       <img
-        src="/images/butterfly-gold.png"
+        src="/images/butterfly-gold.webp"
         alt=""
         className={`hidden sm:block absolute top-14 right-10 w-11 h-11 object-contain animate-butterfly-idle transition-all duration-1000 delay-900 ${ready ? "opacity-65 translate-y-0" : "opacity-0 -translate-y-4"}`}
       />

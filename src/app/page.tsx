@@ -165,7 +165,7 @@ function WeddingContent() {
             <div className="relative z-10 w-full max-w-[1040px] h-[87dvh] md:h-[89vh] flex flex-col items-center justify-end">
               {/* 1. Hordeng Samping Kiri */}
               <img
-                src="/images/javanese-curtain-left.png"
+                src="/images/javanese-curtain-left.webp"
                 alt="Tirai Kiri"
                 className={`pointer-events-none absolute top-0 left-0 h-full w-[22vw] sm:w-[23%] max-w-[250px] object-cover object-right-top z-20 transition-all duration-[1200ms] ease-[cubic-bezier(0.22,1,0.36,1)] delay-200 ${
                   ready ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-12"
@@ -174,7 +174,7 @@ function WeddingContent() {
 
               {/* 2. Hordeng Samping Kanan */}
               <img
-                src="/images/javanese-curtain-right.png"
+                src="/images/javanese-curtain-right.webp"
                 alt="Tirai Kanan"
                 className={`pointer-events-none absolute top-0 right-0 h-full w-[22vw] sm:w-[23%] max-w-[250px] object-cover object-left-top z-20 transition-all duration-[1200ms] ease-[cubic-bezier(0.22,1,0.36,1)] delay-200 ${
                   ready ? "opacity-100 translate-x-0" : "opacity-0 translate-x-12"
@@ -189,7 +189,7 @@ function WeddingContent() {
                   maskImage: "linear-gradient(to bottom, rgba(0,0,0,1) 72%, rgba(0,0,0,0) 100%)",
                 }}
               >
-                <img src="/images/javanese-curtain-top.png" alt="Rumbai Hordeng Atas" className="w-full h-[16vh] sm:h-[20vh] md:h-[23vh] object-cover object-top animate-curtain-breeze" />
+                <img src="/images/javanese-curtain-top.webp" alt="Rumbai Hordeng Atas" className="w-full h-[16vh] sm:h-[20vh] md:h-[23vh] object-cover object-top animate-curtain-breeze" />
               </div>
 
               {/* 4. Tulisan "THE WEDDING OF" + "Surya & Intan" */}
@@ -199,14 +199,14 @@ function WeddingContent() {
                 }`}
               >
                 <span className="m-0 p-0 text-[9px] sm:text-xs uppercase tracking-[0.35em] text-[#F3D899] drop-shadow-[0_2px_6px_rgba(0,0,0,0.95)]">The Wedding of</span>
-                <img src="/images/javanese-title-crest.png" alt="Surya & Intan" className="mt-1 w-[235px] sm:w-[290px] md:w-[330px] max-h-[15vh] object-contain drop-shadow-[0_6px_18px_rgba(0,0,0,0.9)]" />
+                <img src="/images/javanese-title-crest.webp" alt="Surya & Intan" className="mt-1 w-[235px] sm:w-[290px] md:w-[330px] max-h-[15vh] object-contain drop-shadow-[0_6px_18px_rgba(0,0,0,0.9)]" />
               </div>
 
               {/* 5. Baris Bawah Pelaminan: Meja Bunga (Kiri) - Pengantin (Tengah) - Payung Susun (Kanan) */}
               <div className="relative z-30 w-full h-[60dvh] md:h-[63vh] flex items-end justify-center">
                 {/* Meja Vas Bunga & Melati (Kiri) */}
                 <img
-                  src="/images/javanese-flower-table.png"
+                  src="/images/javanese-flower-table.webp"
                   alt="Meja Vas Bunga & Melati"
                   className={`pointer-events-none absolute bottom-0 left-[1%] sm:left-[12%] md:left-[16%] h-[26dvh] sm:h-[31vh] md:h-[35vh] w-auto object-contain z-20 drop-shadow-[0_16px_28px_rgba(0,0,0,0.65)] transition-all duration-1000 ease-out delay-[650ms] ${
                     ready ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-16"
@@ -219,12 +219,12 @@ function WeddingContent() {
                     ready ? "opacity-100 translate-y-0 scale-100" : "opacity-0 translate-y-14 scale-90"
                   }`}
                 >
-                  <img src="/images/javanese-couple-cartoon.png" alt="Pengantin Surya & Intan" className="h-full w-auto max-w-none object-contain animate-couple-float drop-shadow-[0_22px_36px_rgba(0,0,0,0.8)]" />
+                  <img src="/images/javanese-couple-cartoon.webp" alt="Pengantin Surya & Intan" className="h-full w-auto max-w-none object-contain animate-couple-float drop-shadow-[0_22px_36px_rgba(0,0,0,0.8)]" />
                 </div>
 
                 {/* Payung Susun Merah 3 Tingkat (Kanan) */}
                 <img
-                  src="/images/javanese-umbrella-tier.png"
+                  src="/images/javanese-umbrella-tier.webp"
                   alt="Payung Susun Adat"
                   className={`pointer-events-none absolute bottom-0 right-[1%] sm:right-[12%] md:right-[16%] h-[29dvh] sm:h-[35vh] md:h-[40vh] w-auto object-contain z-20 animate-umbrella-sway drop-shadow-[0_16px_28px_rgba(0,0,0,0.65)] transition-all duration-1000 ease-out delay-[750ms] ${
                     ready ? "opacity-100 translate-x-0" : "opacity-0 translate-x-16"
@@ -251,7 +251,7 @@ function WeddingContent() {
       <SectionStage id="hero" gateUnlocked={gateOpened} relayDelayMs={200} className="min-h-screen flex items-center justify-center px-4 py-16 bg-[#240307]">
         {(ready) => (
           <>
-            <div className={`absolute inset-0 bg-cover bg-center transition-all duration-[1400ms] ease-out ${ready ? "opacity-35 scale-100" : "opacity-0 scale-110"}`} style={{ backgroundImage: "url('/images/hero-bg-mist.jpg')" }} />
+            <div className={`absolute inset-0 bg-cover bg-center transition-all duration-[1400ms] ease-out ${ready ? "opacity-35 scale-100" : "opacity-0 scale-110"}`} style={{ backgroundImage: "url('/images/hero-bg-mist.webp')" }} />
             <div
               className="absolute inset-0"
               style={{
@@ -260,23 +260,23 @@ function WeddingContent() {
             />
 
             <img
-              src="/images/rose-petals-float.png"
+              src="/images/rose-petals-float.webp"
               alt=""
               aria-hidden="true"
               className={`pointer-events-none absolute inset-0 w-full h-full object-cover animate-petals-drift transition-opacity duration-1000 delay-300 ${ready ? "opacity-85" : "opacity-0"}`}
             />
 
             <TiltCard3D className="relative z-10 w-full max-w-[430px] aspect-[3/4] flex items-center justify-center">
-              <img src="/images/hero-frame-oval.png" alt="Bingkai Medali Oval" className={`absolute inset-0 w-full h-full object-contain ${ready ? "animate-frame-sketch-real" : "opacity-0"}`} />
+              <img src="/images/hero-frame-oval.webp" alt="Bingkai Medali Oval" className={`absolute inset-0 w-full h-full object-contain ${ready ? "animate-frame-sketch-real" : "opacity-0"}`} />
 
               <img
-                src="/images/flower-cluster-white.png"
+                src="/images/flower-cluster-white.webp"
                 alt="Rangkaian Mawar Putih"
                 className={`pointer-events-none absolute -top-6 -left-6 w-48 sm:w-56 object-contain z-20 transition-all duration-1000 ease-out delay-[600ms] ${ready ? "opacity-100 scale-100 rotate-0" : "opacity-0 scale-50 -rotate-12"}`}
               />
 
               <img
-                src="/images/flower-cluster-pink.png"
+                src="/images/flower-cluster-pink.webp"
                 alt="Rangkaian Peony Pink"
                 className={`pointer-events-none absolute -top-5 -right-6 w-48 sm:w-56 object-contain z-20 -scale-x-100 transition-all duration-1000 ease-out delay-[750ms] ${
                   ready ? "opacity-100 scale-100 rotate-0" : "opacity-0 scale-50 rotate-12"
@@ -284,13 +284,13 @@ function WeddingContent() {
               />
 
               <img
-                src="/images/flower-cluster-white.png"
+                src="/images/flower-cluster-white.webp"
                 alt="Rangkaian Bunga Bawah"
                 className={`pointer-events-none absolute -bottom-6 -left-5 w-44 sm:w-52 object-contain z-20 -scale-y-100 transition-all duration-1000 ease-out delay-[850ms] ${ready ? "opacity-100 scale-100" : "opacity-0 scale-50"}`}
               />
 
               <img
-                src="/images/flower-cluster-pink.png"
+                src="/images/flower-cluster-pink.webp"
                 alt="Rangkaian Bunga Kanan Bawah"
                 className={`pointer-events-none absolute -bottom-6 -right-5 w-44 sm:w-52 object-contain z-20 -scale-x-100 -scale-y-100 transition-all duration-1000 ease-out delay-[950ms] ${
                   ready ? "opacity-100 scale-100" : "opacity-0 scale-50"
@@ -301,7 +301,7 @@ function WeddingContent() {
               <DoveFlight active={gateOpened && ready} startDelayMs={750} flightDurationMs={1400} side="left" perchClassName="bottom-3 left-5 w-24 h-24 sm:w-28 sm:h-28" onLanded={() => setHeroDoveLanded(true)} />
 
               <img
-                src="/images/butterfly-gold.png"
+                src="/images/butterfly-gold.webp"
                 alt="Kupu-kupu Emas"
                 className={`pointer-events-none absolute top-1/3 right-2 w-14 h-14 object-contain z-30 animate-butterfly-idle transition-all duration-1000 delay-[1600ms] ${ready ? "opacity-100 translate-x-0" : "opacity-0 translate-x-12"}`}
               />
@@ -330,7 +330,7 @@ function WeddingContent() {
       <SectionStage id="couple" relayDelayMs={200} className="min-h-screen flex items-center justify-center px-4 py-24 bg-[#2A0409]">
         {(ready) => (
           <>
-            <div className={`absolute inset-0 bg-cover bg-center transition-all duration-[1300ms] ${ready ? "opacity-25 scale-100" : "opacity-0 scale-105"}`} style={{ backgroundImage: "url('/images/garden-path-twilight.jpg')" }} />
+            <div className={`absolute inset-0 bg-cover bg-center transition-all duration-[1300ms] ${ready ? "opacity-25 scale-100" : "opacity-0 scale-105"}`} style={{ backgroundImage: "url('/images/garden-path-twilight.webp')" }} />
             <div
               className="absolute inset-0"
               style={{
@@ -340,11 +340,11 @@ function WeddingContent() {
 
             <div className="relative z-10 max-w-4xl w-full text-center">
               <div className={`mx-auto w-32 h-32 sm:w-36 sm:h-36 transition-all duration-1000 ease-out delay-300 ${ready ? "opacity-100 translate-y-0 scale-100" : "opacity-0 -translate-y-12 scale-75"}`}>
-                <img src="/images/rings-crest-3d.png" alt="Emblem Cincin Kawin" className="w-full h-full object-contain drop-shadow-[0_14px_24px_rgba(0,0,0,0.45)]" />
+                <img src="/images/rings-crest-3d.webp" alt="Emblem Cincin Kawin" className="w-full h-full object-contain drop-shadow-[0_14px_24px_rgba(0,0,0,0.45)]" />
               </div>
 
               <img
-                src="/images/floral-divider-3d.png"
+                src="/images/floral-divider-3d.webp"
                 alt=""
                 aria-hidden="true"
                 className={`mx-auto w-72 sm:w-96 object-contain -mt-2 mb-6 transition-all duration-1000 delay-500 ${ready ? "opacity-100 scale-100" : "opacity-0 scale-75"}`}
@@ -357,8 +357,8 @@ function WeddingContent() {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-8">
                   {/* KARTU MEMPELAI PRIA */}
                   <TiltCard3D className="relative rounded-3xl bg-[#FAF6EE] p-8 pt-14 shadow-2xl border border-[#D6B779]/70">
-                    <img src="/images/card-crown-top.png" alt="" className="pointer-events-none absolute -top-9 left-1/2 -translate-x-1/2 w-52 object-contain" />
-                    <img src="/images/corner-rose-mini.png" alt="" className="pointer-events-none absolute -bottom-4 -left-4 w-20 object-contain" />
+                    <img src="/images/card-crown-top.webp" alt="" className="pointer-events-none absolute -top-9 left-1/2 -translate-x-1/2 w-52 object-contain" />
+                    <img src="/images/corner-rose-mini.webp" alt="" className="pointer-events-none absolute -bottom-4 -left-4 w-20 object-contain" />
 
                     {/* Bingkai Foto Mempelai Pria */}
                     <div className="relative mx-auto mb-5 w-40 h-48 sm:w-44 sm:h-52">
@@ -367,7 +367,7 @@ function WeddingContent() {
                       <div className="relative w-full h-full rounded-t-full rounded-b-xl overflow-hidden bg-gradient-to-b from-[#7A111E] to-[#3B060C]">
                         <span className="pointer-events-none absolute inset-0 flex items-center justify-center font-script text-5xl text-[#F3D899]/85 select-none">S</span>
                         <img
-                          src="/images/Surya.jpeg"
+                          src="/images/Surya.webp"
                           alt="Foto Surya Hermawan"
                           className="relative z-10 block w-full h-full object-cover object-[center_80%] scale-125 transition-transform duration-700 hover:scale-[1.3]"
                           onError={(e) => {
@@ -384,8 +384,8 @@ function WeddingContent() {
 
                   {/* KARTU MEMPELAI WANITA */}
                   <TiltCard3D className="relative rounded-3xl bg-[#FAF6EE] p-8 pt-14 shadow-2xl border border-[#D6B779]/70">
-                    <img src="/images/card-crown-top.png" alt="" className="pointer-events-none absolute -top-9 left-1/2 -translate-x-1/2 w-52 object-contain" />
-                    <img src="/images/corner-rose-mini.png" alt="" className="pointer-events-none absolute -bottom-4 -right-4 w-20 object-contain -scale-x-100" />
+                    <img src="/images/card-crown-top.webp" alt="" className="pointer-events-none absolute -top-9 left-1/2 -translate-x-1/2 w-52 object-contain" />
+                    <img src="/images/corner-rose-mini.webp" alt="" className="pointer-events-none absolute -bottom-4 -right-4 w-20 object-contain -scale-x-100" />
 
                     {/* Bingkai Foto Mempelai Wanita */}
                     <div className="relative mx-auto mb-5 w-40 h-48 sm:w-44 sm:h-52">
@@ -394,7 +394,7 @@ function WeddingContent() {
                       <div className="relative w-full h-full rounded-t-full rounded-b-xl overflow-hidden bg-gradient-to-b from-[#7A111E] to-[#3B060C]">
                         <span className="pointer-events-none absolute inset-0 flex items-center justify-center font-script text-5xl text-[#F3D899]/85 select-none">I</span>
                         <img
-                          src="/images/Intan.jpeg"
+                          src="/images/Intan.webp"
                           alt="Foto Intan"
                           className="relative z-10 block w-full h-full object-cover object-[center_80%] scale-125 transition-transform duration-700 hover:scale-[1.3]"
                           onError={(e) => {
@@ -424,7 +424,7 @@ function WeddingContent() {
             <div
               className={`absolute inset-0 bg-cover bg-center transition-all duration-[1400ms] ${ready ? "opacity-25 scale-100" : "opacity-0 scale-108"}`}
               style={{
-                backgroundImage: "url('/images/glasshouse-pavilion-3d.jpg')",
+                backgroundImage: "url('/images/glasshouse-pavilion-3d.webp')",
               }}
             />
             <div
@@ -435,12 +435,12 @@ function WeddingContent() {
             />
 
             <img
-              src="/images/lantern-hanging.png"
+              src="/images/lantern-hanging.webp"
               alt="Lentera Taman Kiri"
               className={`pointer-events-none absolute top-0 left-3 sm:left-12 w-24 sm:w-32 object-contain animate-lantern-sway transition-all duration-1000 delay-300 ${ready ? "opacity-100 translate-y-0" : "opacity-0 -translate-y-28"}`}
             />
             <img
-              src="/images/lantern-hanging.png"
+              src="/images/lantern-hanging.webp"
               alt="Lentera Taman Kanan"
               className={`pointer-events-none absolute top-0 right-3 sm:right-12 w-24 sm:w-32 object-contain animate-lantern-sway-delayed transition-all duration-1000 delay-500 ${
                 ready ? "opacity-100 translate-y-0" : "opacity-0 -translate-y-28"
@@ -450,11 +450,11 @@ function WeddingContent() {
             <div className={`relative z-10 max-w-4xl w-full text-center transition-all duration-1000 delay-[1100ms] ${ready ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}>
               <p className="text-xs uppercase tracking-[0.3em] text-[#E8C988]">Rangkaian Acara</p>
               <h2 className="font-serif text-3xl sm:text-5xl font-semibold text-[#FAF6EE] mt-2">Sabtu, 09 Januari 2027</h2>
-              <img src="/images/floral-divider-3d.png" alt="" className="mx-auto w-72 sm:w-96 object-contain my-4" />
+              <img src="/images/floral-divider-3d.webp" alt="" className="mx-auto w-72 sm:w-96 object-contain my-4" />
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
                 <TiltCard3D className="relative rounded-3xl bg-[#FAF6EE] p-8 shadow-2xl border border-[#D6B779]/70">
-                  <img src="/images/botanical-sprig.png" alt="" className="pointer-events-none absolute top-3 right-3 w-16 opacity-80" />
+                  <img src="/images/botanical-sprig.webp" alt="" className="pointer-events-none absolute top-3 right-3 w-16 opacity-80" />
                   <h3 className="font-serif text-2xl font-bold text-[#2B2620]">Akad Nikah</h3>
                   <p className="text-sm font-semibold text-[#7A111E] mt-2">09.00 – 10.00 WIB</p>
                   <p className="text-sm text-[#4A4338] mt-3 leading-relaxed">
@@ -465,7 +465,7 @@ function WeddingContent() {
                 </TiltCard3D>
 
                 <TiltCard3D className="relative rounded-3xl bg-[#FAF6EE] p-8 shadow-2xl border border-[#D6B779]/70">
-                  <img src="/images/botanical-sprig.png" alt="" className="pointer-events-none absolute top-3 left-3 w-16 opacity-80 -scale-x-100" />
+                  <img src="/images/botanical-sprig.webp" alt="" className="pointer-events-none absolute top-3 left-3 w-16 opacity-80 -scale-x-100" />
                   <h3 className="font-serif text-2xl font-bold text-[#2B2620]">Resepsi Pernikahan</h3>
                   <p className="text-sm font-semibold text-[#7A111E] mt-2">11.00 – Selesai</p>
                   <p className="text-sm text-[#4A4338] mt-3 leading-relaxed">
@@ -501,7 +501,7 @@ function WeddingContent() {
       <SectionStage id="rsvp" relayDelayMs={200} className="min-h-screen flex items-center justify-center px-4 pt-24 pb-32 bg-[#240307]">
         {(ready) => (
           <>
-            <div className={`absolute inset-0 bg-cover bg-center transition-all duration-1000 ${ready ? "opacity-25 scale-100" : "opacity-0 scale-105"}`} style={{ backgroundImage: "url('/images/hero-bg-mist.jpg')" }} />
+            <div className={`absolute inset-0 bg-cover bg-center transition-all duration-1000 ${ready ? "opacity-25 scale-100" : "opacity-0 scale-105"}`} style={{ backgroundImage: "url('/images/hero-bg-mist.webp')" }} />
             <div
               className="absolute inset-0"
               style={{
@@ -511,9 +511,9 @@ function WeddingContent() {
 
             <div className="relative z-10 max-w-3xl w-full">
               <div className={`text-center transition-all duration-1000 delay-200 ${ready ? "opacity-100 scale-100" : "opacity-0 scale-75"}`}>
-                <img src="/images/wax-seal-3d.png" alt="Segel Emas" className="mx-auto w-20 h-20 object-contain mb-3" />
+                <img src="/images/wax-seal-3d.webp" alt="Segel Emas" className="mx-auto w-20 h-20 object-contain mb-3" />
                 <h2 className="font-serif text-3xl sm:text-4xl font-semibold text-[#FAF6EE]">Konfirmasi Kehadiran &amp; Ucapan</h2>
-                <img src="/images/floral-divider-3d.png" alt="" className="mx-auto w-72 object-contain my-3" />
+                <img src="/images/floral-divider-3d.webp" alt="" className="mx-auto w-72 object-contain my-3" />
               </div>
 
               <div className={`mt-6 rounded-3xl bg-[#FAF6EE] p-6 sm:p-8 shadow-2xl border border-[#D6B779]/70 transition-all duration-1000 delay-[750ms] ${ready ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}>

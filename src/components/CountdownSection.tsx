@@ -78,10 +78,10 @@ export default function CountdownSection() {
 
           {/* Ornamen Tradisional Jawa Sisi Kiri & Kanan */}
           <div className={`absolute left-0 bottom-0 top-0 w-24 sm:w-36 hidden md:flex flex-col justify-between py-12 pointer-events-none opacity-20 transition-opacity duration-1000 ${ready ? "opacity-25" : "opacity-0"}`}>
-            <img src="/images/javanese-curtain-left.png" alt="" className="h-full object-cover mix-blend-color-dodge" />
+            <img src="/images/javanese-curtain-left.webp" alt="" className="h-full object-cover mix-blend-color-dodge" />
           </div>
           <div className={`absolute right-0 bottom-0 top-0 w-24 sm:w-36 hidden md:flex flex-col justify-between py-12 pointer-events-none opacity-20 transition-opacity duration-1000 ${ready ? "opacity-25" : "opacity-0"}`}>
-            <img src="/images/javanese-curtain-right.png" alt="" className="h-full object-cover mix-blend-color-dodge" />
+            <img src="/images/javanese-curtain-right.webp" alt="" className="h-full object-cover mix-blend-color-dodge" />
           </div>
 
           <div className={`relative z-10 max-w-4xl w-full text-center transition-all duration-1000 delay-300 ${ready ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}>
@@ -89,7 +89,7 @@ export default function CountdownSection() {
             <h2 className="font-serif text-3xl sm:text-5xl font-semibold text-[#FAF6EE] mt-2">Countdown Pernikahan</h2>
             <p className="font-serif italic text-sm sm:text-base text-[#F3D899]/90 mt-2">Sabtu, 09 Januari 2027 • Surya &amp; Intan</p>
 
-            <img src="/images/floral-divider-3d.png" alt="" aria-hidden="true" className="mx-auto w-72 sm:w-96 object-contain my-5" />
+            <img src="/images/floral-divider-3d.webp" alt="" aria-hidden="true" className="mx-auto w-72 sm:w-96 object-contain my-5" />
 
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6 mt-4">
               {units.map((unit) => (

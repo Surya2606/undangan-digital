@@ -18,31 +18,24 @@ interface DoveFlightProps {
 }
 
 const FLAP_FRAMES = [
-  "/images/dove-flap-1.png",
-  "/images/dove-flap-2.png",
-  "/images/dove-flap-3.png",
-  "/images/dove-flap-4.png",
-  "/images/dove-flap-5.png",
-  "/images/dove-flap-6.png",
-  "/images/dove-flap-7.png",
-  "/images/dove-flap-8.png",
-  "/images/dove-flap-9.png",
+  "/images/dove-flap-1.webp",
+  "/images/dove-flap-2.webp",
+  "/images/dove-flap-3.webp",
+  "/images/dove-flap-4.webp",
+  "/images/dove-flap-5.webp",
+  "/images/dove-flap-6.webp",
+  "/images/dove-flap-7.webp",
+  "/images/dove-flap-8.webp",
+  "/images/dove-flap-9.webp",
 ];
 
-export default function DoveFlight({
-  active,
-  startDelayMs = 850,
-  flightDurationMs = 1550,
-  side = "left",
-  perchClassName = "bottom-3 left-4 w-24 h-24 sm:w-28 sm:h-28",
-  onLanded,
-}: DoveFlightProps) {
+export default function DoveFlight({ active, startDelayMs = 850, flightDurationMs = 1550, side = "left", perchClassName = "bottom-3 left-4 w-24 h-24 sm:w-28 sm:h-28", onLanded }: DoveFlightProps) {
   const [phase, setPhase] = useState<"waiting" | "flying" | "perched">("waiting");
   const [frameIndex, setFrameIndex] = useState(0);
 
   // Preload 9 frame kepakan + pose hinggap agar tidak berkedip saat transisi
   useEffect(() => {
-    [...FLAP_FRAMES, "/images/dove-perched.png"].forEach((src) => {
+    [...FLAP_FRAMES, "/images/dove-perched.webp"].forEach((src) => {
       const img = new window.Image();
       img.src = src;
     });
@@ -76,37 +69,16 @@ export default function DoveFlight({
     return () => clearInterval(interval);
   }, [phase]);
 
-  const initialOffset =
-    side === "left"
-      ? "opacity-0 -translate-x-44 -translate-y-32 rotate-12 scale-90"
-      : "opacity-0 translate-x-44 -translate-y-32 -rotate-12 scale-90";
+  const initialOffset = side === "left" ? "opacity-0 -translate-x-44 -translate-y-32 rotate-12 scale-90" : "opacity-0 translate-x-44 -translate-y-32 -rotate-12 scale-90";
 
-  const landedTransform =
-    side === "left"
-      ? "opacity-100 translate-x-0 translate-y-0 rotate-0 scale-100"
-      : "opacity-100 translate-x-0 translate-y-0 rotate-0 scale-100 -scale-x-100";
+  const landedTransform = side === "left" ? "opacity-100 translate-x-0 translate-y-0 rotate-0 scale-100" : "opacity-100 translate-x-0 translate-y-0 rotate-0 scale-100 -scale-x-100";
 
   return (
-    <div
-      style={{ transitionDuration: `${flightDurationMs}ms` }}
-      className={`pointer-events-none absolute z-30 transition-all ease-[cubic-bezier(0.22,1,0.36,1)] ${perchClassName} ${
-        phase === "waiting" ? initialOffset : landedTransform
-      }`}
-    >
+    <div style={{ transitionDuration: `${flightDurationMs}ms` }} className={`pointer-events-none absolute z-30 transition-all ease-[cubic-bezier(0.22,1,0.36,1)] ${perchClassName} ${phase === "waiting" ? initialOffset : landedTransform}`}>
       {phase === "perched" ? (
-        <img
-          src="/images/dove-perched.png"
-          alt="Merpati Putih Hinggap"
-          className="w-full h-full object-contain drop-shadow-[0_10px_16px_rgba(0,0,0,0.28)]"
-        />
+        <img src="/images/dove-perched.webp" alt="Merpati Putih Hinggap" className="w-full h-full object-contain drop-shadow-[0_10px_16px_rgba(0,0,0,0.28)]" />
       ) : (
-        <img
-          src={FLAP_FRAMES[frameIndex]}
-          alt="Merpati Putih Terbang"
-          className={`w-full h-full object-contain drop-shadow-[0_12px_18px_rgba(0,0,0,0.25)] ${
-            side === "right" ? "-scale-x-100" : ""
-          }`}
-        />
+        <img src={FLAP_FRAMES[frameIndex]} alt="Merpati Putih Terbang" className={`w-full h-full object-contain drop-shadow-[0_12px_18px_rgba(0,0,0,0.25)] ${side === "right" ? "-scale-x-100" : ""}`} />
       )}
     </div>
   );
