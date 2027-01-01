@@ -2,7 +2,7 @@
 
 import React, { Suspense, useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
-import { CalendarHeart, ChevronDown, Clock, Gift, Heart, Home, MapPin, MessageCircleHeart, Send, Sparkles, Users } from "lucide-react";
+import { BookOpen, CalendarHeart, ChevronDown, Clock, Gift, Heart, Home, MapPin, MessageCircleHeart, Send, Sparkles, Users } from "lucide-react";
 import GateCover3D from "@/components/GateCover3D";
 import SectionStage from "@/components/SectionStage";
 import DoveFlight from "@/components/DoveFlight";
@@ -11,6 +11,7 @@ import TiltCard3D from "@/components/TiltCard3D";
 import AmbientMusic from "@/components/AmbientMusic";
 import CountdownSection from "@/components/CountdownSection";
 import GiftSection from "@/components/GiftSection";
+import Whist from "@/components/Whist";
 import { supabase } from "@/lib/supabase";
 
 const MAROON_BG_STYLE: React.CSSProperties = {
@@ -319,6 +320,8 @@ function WeddingContent() {
         )}
       </SectionStage>
 
+      <Whist />
+
       {/* =====================================================================
           SECTION 4B: HITUNG MUNDUR (COUNTDOWN - NUANSA MAROON)
          ===================================================================== */}
@@ -592,6 +595,9 @@ function WeddingContent() {
         </a>
         <a href="#hero" className="p-2 text-[#E8C988] hover:scale-110 transition-transform" title="Save Our Date">
           <Home className="w-4 h-4" />
+        </a>
+        <a href="#pray" className="p-2 text-[#E8C988] hover:scale-110 transition-transform" title="Save Our Date">
+          <BookOpen className="w-4 h-4" />
         </a>
         <a href="#countdown" className="p-2 text-[#E8C988] hover:scale-110 transition-transform" title="Countdown">
           <Clock className="w-4 h-4" />
